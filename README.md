@@ -1,15 +1,49 @@
-# Regain Plugins
+<a href="https://regain.cz/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=regain_plugins&amp;utm_content=cs_logo#uvod">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/regain-dark.svg">
+    <img alt="Regain" src="assets/regain-color.svg" width="172">
+  </picture>
+</a>
 
-Install **Regain Brain** for cited research or **Regain Mail** for email. Each service uses personal OAuth. Each source directory includes Claude Code and Agent Plugins manifests, shared skills and a remote MCP connection.
+[English](README.en.md)
 
-| Package | What you can do | MCP endpoint |
-| --- | --- | --- |
-| [Regain Brain](plugins/regain-brain) | Search libraries, cite sources and review proposed changes | https://brain.regain.cloud/mcp |
-| [Regain Mail](plugins/regain-mail) | Work with authorized mailboxes and review outgoing mail | https://mail.regain.cloud/mcp |
+# Od zákaznického dotazu k odpovědi s Regainem
 
-## Claude Code
+**„Stihnete dodat zakázku do pátku, když dnes změníme rozměry?“**
 
-Add the marketplace, then run the install command for each service you want.
+Než zákazníkovi slíbíte termín, potřebujete vědět, co jste si domluvili a co ještě musí potvrdit výroba. **Regain Brain** dohledá podklady a ukáže zdroje. **Regain Mail** najde související e-maily a připraví odpověď, kterou před odesláním schválíte.
+
+Oba pluginy můžete používat samostatně v Claude Code nebo ve webovém ChatGPT po nastavení správcem.
+
+[Jak začít](#jak-začít) · [Co stavíme v Regainu](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=cs_projects#projekty) · [Probrat vlastní řešení](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=cs_intro#kontakt)
+
+## Regain Brain
+
+**Dohledejte, co platí a odkud to víte.** Brain prohledá vaše znalostní knihovny, porovná záznamy a u odpovědi uvede zdroje. Když se zápisy rozcházejí, můžete si otevřít původní podklady.
+
+> V knihovně zakázky najdi poslední schválené rozměry a podmínky změny termínu. U každého údaje uveď zdroj a datum. Co ještě potřebujeme ověřit?
+
+Po poradě můžete Brainu předat zápis. Navrhne, které poznámky doplnit a co už v knihovně máte. Změny si před uložením projdete.
+
+[Otevřít Regain Brain](https://brain.regain.cloud/) · [Prohlédnout plugin](plugins/regain-brain)
+
+## Regain Mail
+
+**Připravte odpověď, která navazuje na poslední domluvu.** Mail vyhledá zprávy ve schránce, kterou mu zpřístupníte. Můžete si nechat shrnout celé vlákno a připravit koncept.
+
+> Najdi poslední e-mail o změně rozměrů. V konceptu potvrď přijetí změny, vypiš chybějící údaje a napiš, že termín ověříme s výrobou. Zatím nic neposílej.
+
+Když se rozhodnete zprávu odeslat, zkontrolujete adresáty i text a odeslání potvrdíte.
+
+[Otevřít Regain Mail](https://mail.regain.cloud/) · [Prohlédnout plugin](plugins/regain-mail)
+
+## Jak začít
+
+Potřebujete vlastní účet s přístupem k příslušné službě. Při přihlášení si vyberete, které knihovny nebo schránky smí asistent používat. Samotná instalace mu přístup k datům nedá.
+
+### Claude Code
+
+Přidejte tržiště a spusťte instalační příkaz pro vybraný plugin.
 
 ```text
 /plugin marketplace add regain-cz/regain-plugins
@@ -17,37 +51,20 @@ Add the marketplace, then run the install command for each service you want.
 /plugin install regain-mail@regain-plugins
 ```
 
-Open `/mcp` to authenticate. Ask the assistant to list accessible libraries or mailboxes to check the connection without writing data.
+V nabídce `/mcp` se přihlaste. Pro první kontrolu stačí požádat asistenta, aby vypsal dostupné knihovny nebo schránky.
 
-## ChatGPT web
+### ChatGPT web
 
-Importing the repository root in ChatGPT can produce [desktop-only plugins](https://learn.chatgpt.com/docs/enterprise/plugin-management#desktop-only-plugins). For web use, build from the same sources with an approved app for each selected service.
+V nabídce **Pluginy** vyhledejte **Regain Brain** nebo **Regain Mail** a zvolte **Připojit**. Pokud plugin nevidíte nebo je označený jen pro desktop, předejte správci [návod pro webový ChatGPT](docs/SETUP.md#chatgpt-web). Přímý import tohoto repozitáře může být omezený na desktop.
 
-1. In the target workspace, open each existing app and verify its HTTPS endpoint against the table. If missing, register a [custom OAuth MCP connection](https://developers.openai.com/plugins/deploy/connect-chatgpt) and review access. Each member signs in individually. Keep the underlying app available to the relevant roles.
-2. Copy the verified app IDs into the corresponding environment variables below. For a detail URL ending in `plugin_asdk_app_…`, remove only `plugin_`. Never use an OAuth secret, bearer token or a marketplace plugin ID. The builder checks syntax and uniqueness. Only the administrator can verify app ownership and access.
-3. Run with Python 3.9+ from the source directory. Use a new private destination outside the repository. Omit a service flag to build a subset.
+[Další klienti a adresy MCP](docs/SETUP.md#other-clients) · [Správa tržiště](docs/SETUP.md#publish-updates-through-github)
 
-```sh
-python scripts/build_chatgpt.py ../private-web-export --brain "$BRAIN_APP_ID" --mail "$MAIL_APP_ID"
-```
+## Co vám ve firmě bere čas?
 
-4. Use **one** delivery method. Upload the individual ZIPs in Admin → Plugins, or copy the generated `catalog` directory to `regain` in a private workspace GitHub repository and sync path `regain` on main. For migration, edit the existing marketplace source to preserve matching plugin IDs. Keep all generated files private. A ZIP upload is a snapshot. Rebuild on every release. Keep a single source per plugin in the target workspace. A GitHub-managed plugin may need a migration before switching sources.
-5. Check the installed plugin on the web with the desktop client closed. Verify personal OAuth and a read-only list of libraries or mailboxes. Verify denial for an unauthorized account. Retire the prior listing only after verification, without disabling the backing app.
+Které informace váš tým pořád hledá a co potom ručně přepisuje? V Regainu stavíme AI agenty, automatizujeme firemní procesy a vyvíjíme software na míru. Pro první rozhovor stačí popsat jeden opakující se úkol.
 
-Run `python -B -m unittest discover -s scripts -p test_chatgpt.py -v` for packaging and isolation checks. Tests use synthetic IDs. A private app reference works only where that app is available. The builder cannot register an app, approve it or publish it globally.
+**[Probrat svůj postup s Regainem](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=cs_footer#kontakt)** · [info@regain.cz](mailto:info@regain.cz)
 
-### Publish updates through GitHub
+---
 
-For an existing private marketplace with that generated layout, run `python -B scripts/publish_web.py OWNER/REPO` from a clean checkout of the shared GitHub main branch. Review the preview and append `--push` to publish a fast-forward update. Requires Git, Python and authenticated GitHub CLI access to both repositories. Each target retains its app bindings. Review removed files manually. The publisher leaves other entries alone and skips identical builds. Sync the target marketplace in ChatGPT to pick up the release immediately.
-
-## Other clients
-
-Use the package directory in a client that supports Agent Plugins and remote MCP over Streamable HTTP. Availability depends on client support and workspace approval. If configuring MCP directly, use the endpoint above. Avoid duplicate connections. Direct MCP configuration alone does not install the skills.
-
-Sign in with your own account in the browser. Review the selected resources and permissions before granting access. Never share credentials or authorization codes in chat. Installing a plugin grants no access to service data.
-
-## Verification
-
-Run `claude plugin validate .` from the repository root and `claude plugin validate plugins/regain-brain` for Brain. Repeat for Mail. Compare each package's two MCP manifests with the table above. Validate plugin.json and mcp.json against their declared schemas. Test installation in a separate profile.
-
-See [requirements and acceptance scenarios](docs/BUSINESS_SPEC.md). The MIT license declared by Regain Brain applies to that package only. This catalog grants no additional license for Mail.
+[Dokumentace a licence](docs/SETUP.md#verification) · [Požadavky a scénáře](docs/BUSINESS_SPEC.md)

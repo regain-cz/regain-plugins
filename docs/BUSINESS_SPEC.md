@@ -2,7 +2,7 @@
 
 Veřejný katalog obsahuje pouze Regain Brain a Regain Mail. Člen týmu instaluje jeden balíček pro každou službu. Přijatá změna distribuce sjednocuje varianty pro různé klienty. Zdrojový katalog neobsahuje identifikátory aplikací pracovního prostoru. Přístup k datům určuje služba po osobním přihlášení. Dostupnost v konkrétním klientovi závisí na podpoře vzdáleného MCP nebo schválené aplikace a pravidlech správce.
 
-[Instalace a ověření](../README.md) · [Katalog](../.claude-plugin/marketplace.json)
+[Instalace](../README.md#jak-začít) · [Ověření](SETUP.md#verification) · [Katalog](../.claude-plugin/marketplace.json)
 
 ## Požadavky a scénáře
 
@@ -122,7 +122,7 @@ Odesílatel potřebuje zkontrolovat konkrétní adresu a obsah. Jedna žádost c
 
 Správce potřebuje distribuovat Brain a Mail i v dalších pracovních prostorech bez sdílení přihlašovacích údajů a údržby druhé sady postupů. Z jednoho zdroje pro každou službu vzniká balíček pro zvoleného klienta. Přímá deklarace MCP může omezit import na desktop. Web proto využívá existující aplikaci dostupnou v cílovém prostoru. Tato volba vyžaduje při nasazení ověřit aplikaci i její oprávnění. ID pracovních prostorů a jejich aplikací nepatří do sdíleného zdroje.
 
-[Distribuce a test](../README.md#chatgpt-web) · [Generátor](../scripts/build_chatgpt.py)
+[Distribuce a test](SETUP.md#chatgpt-web) · [Generátor](../scripts/build_chatgpt.py)
 
 | Scénář | Podmínka a akce | Výsledek |
 |---|---|---|
@@ -131,6 +131,17 @@ Správce potřebuje distribuovat Brain a Mail i v dalších pracovních prostore
 | UC-26 (BR-12) | Člen otevře webový ChatGPT a vybere jediný plugin služby. | Bez desktopu se osobně přihlásí a ověří oprávnění podle UC-05 či UC-17. Nedostupná aplikace nesmí vést k použití jiné identity. |
 | UC-27 (BR-12) | Uživatel instaluje tutéž službu přes Claude Code. | Dostane stejné postupy s přímým HTTPS MCP bez závislosti na aplikaci ChatGPT. |
 | UC-28 (BR-12) | Správce vydá změnu na GitHubu a spustí [aktualizaci](../scripts/publish_web.py) soukromého tržiště | Ověří se čistá vydaná verze a soukromý cíl. Zachovají se vazby aplikací a ostatní položky. Chybějící vazba zastaví vydání. |
+
+### BR-13 · Veřejné tržiště jako cesta k Regainu
+
+Návštěvník potřebuje před instalací poznat přínos každé služby. Regain chce zájemci umožnit snadno popsat vlastní firemní postup. Společný příklad ukazuje samostatné použití obou pluginů. Technické detaily patří do [návodu správce](SETUP.md). Odkazy na web používají jen společné parametry kampaně a jazyka bez uživatelských identifikátorů.
+
+| Scénář | Podmínka a akce | Kritérium přijetí |
+|---|---|---|
+| UC-29 (BR-13, BR-01) | Návštěvník otevře [české](../README.md) nebo [anglické](../README.en.md) představení. | U obou produktů najde příklad dotazu, přístup do služby i postup instalace. Rozpozná, co musí schválit a kdy potřebuje správce. |
+| UC-30 (BR-13) | Zájemce bez účtu vybere ukázky projektů nebo kontakt. | Odkaz vede přímo na příslušnou sekci webu Regain a odlišuje návštěvy z GitHubu. Kontakt je dostupný i e-mailem. |
+
+Implementováno v obou jazykových verzích. Ověření zahrnuje odkazy, příkazy a shodu s postupy pluginů. Počet návštěv a poptávek se zde nevyhodnocuje.
 
 ## Stav a důkazy
 
