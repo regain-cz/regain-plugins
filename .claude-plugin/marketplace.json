@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "regain-plugins",
+  "description": "Regain Brain and Mail plugins for knowledge libraries and connected mailboxes.",
+  "owner": {
+    "name": "Regain",
+    "url": "https://github.com/regain-cz"
+  },
+  "plugins": [
+    {
+      "name": "regain-brain",
+      "source": "./plugins/regain-brain",
+      "description": "Connect Regain Brain, set up libraries, turn supplied material into reviewed notes, and search and cite sources.",
+      "category": "productivity",
+      "tags": [
+        "knowledge",
+        "search",
+        "citations",
+        "mcp"
+      ]
+    },
+    {
+      "name": "regain-mail",
+      "source": "./plugins/regain-mail",
+      "description": "Connect to Regain Mail and work with the mailboxes authorized by their owner.",
+      "category": "productivity",
+      "tags": [
+        "email",
+        "mcp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "regain-mail": {
+      "type": "http",
+      "url": "https://mail.regain.cloud/mcp"
+    }
+  }
+}

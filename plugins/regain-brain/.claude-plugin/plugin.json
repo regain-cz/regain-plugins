@@ -1,0 +1,19 @@
+{
+  "name": "regain-brain",
+  "version": "1.4.0",
+  "description": "Connect Regain Brain, set up libraries, turn supplied material into reviewed notes, and search and cite sources.",
+  "author": {
+    "name": "Regain",
+    "url": "https://github.com/regain-cz"
+  },
+  "license": "MIT",
+  "homepage": "https://brain.regain.cloud",
+  "repository": "https://github.com/regain-cz/regain-plugins",
+  "keywords": [
+    "regain-brain",
+    "knowledge",
+    "search",
+    "citations",
+    "mcp"
+  ]
+}

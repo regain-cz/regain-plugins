@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "regain-mail",
+  "version": "1.2.0",
+  "description": "Čtěte a třiďte e-maily, připravujte koncepty a odesílejte zprávy po svém potvrzení.",
+  "author": {
+    "name": "Regain",
+    "url": "https://github.com/regain-cz"
+  },
+  "homepage": "https://mail.regain.cloud",
+  "repository": "https://github.com/regain-cz/regain-plugins",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/connect/SKILL.md",
+      "interface": {
+        "displayName": "Regain Mail",
+        "shortDescription": "Připojené schránky",
+        "developerName": "Regain",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "logo": "./assets/mail.png",
+        "composerIcon": "./assets/mail.png",
+        "websiteURL": "https://mail.regain.cloud",
+        "defaultPrompt": "Zkontroluj, které schránky mohu v tomto chatu používat přes Regain Mail.",
+        "longDescription": "Čtěte a třiďte e-maily, připravujte koncepty a odesílejte zprávy po svém potvrzení."
+      }
+    }
+  }
+}

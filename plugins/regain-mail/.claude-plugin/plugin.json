@@ -1,0 +1,15 @@
+{
+  "name": "regain-mail",
+  "version": "1.2.0",
+  "description": "Connect to Regain Mail and work with the mailboxes authorized by their owner.",
+  "author": {
+    "name": "Regain",
+    "url": "https://github.com/regain-cz"
+  },
+  "homepage": "https://mail.regain.cloud",
+  "repository": "https://github.com/regain-cz/regain-plugins",
+  "keywords": [
+    "email",
+    "mcp"
+  ]
+}

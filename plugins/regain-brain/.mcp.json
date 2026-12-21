@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "regain-brain": {
+      "type": "http",
+      "url": "https://brain.regain.cloud/mcp"
+    }
+  }
+}
