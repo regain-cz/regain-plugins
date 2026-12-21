@@ -1,6 +1,6 @@
 # Regain plugin setup and releases
 
-[Česky](../README.md) · [English](../README.en.md)
+[Česky](../README.cs.md) · [English](../README.md)
 
 | Package | What you can do | MCP endpoint |
 | --- | --- | --- |

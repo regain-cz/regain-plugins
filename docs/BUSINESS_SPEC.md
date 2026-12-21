@@ -2,7 +2,7 @@
 
 Veřejný katalog obsahuje pouze Regain Brain a Regain Mail. Člen týmu instaluje jeden balíček pro každou službu. Přijatá změna distribuce sjednocuje varianty pro různé klienty. Zdrojový katalog neobsahuje identifikátory aplikací pracovního prostoru. Přístup k datům určuje služba po osobním přihlášení. Dostupnost v konkrétním klientovi závisí na podpoře vzdáleného MCP nebo schválené aplikace a pravidlech správce.
 
-[Instalace](../README.md#jak-začít) · [Ověření](SETUP.md#verification) · [Katalog](../.claude-plugin/marketplace.json)
+[Instalace](../README.cs.md#jak-začít) · [Ověření](SETUP.md#verification) · [Katalog](../.claude-plugin/marketplace.json)
 
 ## Požadavky a scénáře
 
@@ -138,7 +138,7 @@ Návštěvník potřebuje před instalací poznat přínos každé služby. Rega
 
 | Scénář | Podmínka a akce | Kritérium přijetí |
 |---|---|---|
-| UC-29 (BR-13, BR-01) | Návštěvník otevře [české](../README.md) nebo [anglické](../README.en.md) představení. | U obou produktů najde příklad dotazu, přístup do služby i postup instalace. Rozpozná, co musí schválit a kdy potřebuje správce. |
+| UC-29 (BR-13, BR-01) | Návštěvník otevře [výchozí anglické představení](../README.md) a pod logem přepne na [češtinu](../README.cs.md). | V obou verzích vidí pod logem aktuální jazyk a odkaz na druhou verzi. U obou produktů najde příklad dotazu, přístup do služby i postup instalace. Rozpozná, co musí schválit a kdy potřebuje správce. |
 | UC-30 (BR-13) | Zájemce bez účtu vybere ukázky projektů nebo kontakt. | Odkaz vede přímo na příslušnou sekci webu Regain a odlišuje návštěvy z GitHubu. Kontakt je dostupný i e-mailem. |
 
 Implementováno v obou jazykových verzích. Ověření zahrnuje odkazy, příkazy a shodu s postupy pluginů. Počet návštěv a poptávek se zde nevyhodnocuje.
