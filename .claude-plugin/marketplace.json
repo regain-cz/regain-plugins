@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "regain-plugins",
-  "description": "Regain Brain and Mail plugins for knowledge libraries and connected mailboxes.",
+  "description": "Your business, connected to AI. Connect your team’s tools to Claude Code and ChatGPT with Regain plugins.",
   "owner": {
     "name": "Regain",
     "url": "https://github.com/regain-cz"

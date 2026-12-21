@@ -7,15 +7,17 @@
 
 [English](README.md) · **Česky**
 
-# Od zákaznického dotazu k odpovědi s Regainem
+# Vaše firma propojená s AI.
+
+Pluginy Regain propojují nástroje, které váš tým denně používá, s Claude Code a ChatGPT. Vyberete si pluginy, přihlásíte se vlastním účtem a určíte, k čemu bude mít asistent přístup.
+
+[Jak začít](#jak-začít) · [Co stavíme v Regainu](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=cs_projects#projekty) · [Probrat vlastní řešení](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=cs_intro#kontakt)
+
+## Jak tým vyřídí změnu zakázky na poslední chvíli
 
 **„Stihnete dodat zakázku do pátku, když dnes změníme rozměry?“**
 
 Než zákazníkovi slíbíte termín, potřebujete vědět, co jste si domluvili a co ještě musí potvrdit výroba. **Regain Brain** dohledá podklady a ukáže zdroje. **Regain Mail** najde související e-maily a připraví odpověď, kterou před odesláním schválíte.
-
-Oba pluginy můžete používat samostatně v Claude Code nebo ve webovém ChatGPT po nastavení správcem.
-
-[Jak začít](#jak-začít) · [Co stavíme v Regainu](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=cs_projects#projekty) · [Probrat vlastní řešení](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=cs_intro#kontakt)
 
 ## Regain Brain
 

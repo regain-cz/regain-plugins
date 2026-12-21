@@ -1,6 +1,6 @@
 # Regain Plugins
 
-Veřejný katalog obsahuje pouze Regain Brain a Regain Mail. Člen týmu instaluje jeden balíček pro každou službu. Přijatá změna distribuce sjednocuje varianty pro různé klienty. Zdrojový katalog neobsahuje identifikátory aplikací pracovního prostoru. Přístup k datům určuje služba po osobním přihlášení. Dostupnost v konkrétním klientovi závisí na podpoře vzdáleného MCP nebo schválené aplikace a pravidlech správce.
+Veřejný katalog je otevřený dalším komponentám Regainu schváleným pro zveřejnění. Aktuálně nabízí Regain Brain a Regain Mail. Člen týmu instaluje jeden balíček pro každou službu. Přijatá změna distribuce sjednocuje varianty pro různé klienty. Zdrojový katalog neobsahuje identifikátory aplikací pracovního prostoru. Přístup k datům určuje služba po osobním přihlášení. Dostupnost v konkrétním klientovi závisí na podpoře vzdáleného MCP nebo schválené aplikace a pravidlech správce.
 
 [Instalace](../README.cs.md#jak-začít) · [Ověření](SETUP.md#verification) · [Katalog](../.claude-plugin/marketplace.json)
 
@@ -134,11 +134,12 @@ Správce potřebuje distribuovat Brain a Mail i v dalších pracovních prostore
 
 ### BR-13 · Veřejné tržiště jako cesta k Regainu
 
-Návštěvník potřebuje před instalací poznat přínos každé služby. Regain chce zájemci umožnit snadno popsat vlastní firemní postup. Společný příklad ukazuje samostatné použití obou pluginů. Technické detaily patří do [návodu správce](SETUP.md). Odkazy na web používají jen společné parametry kampaně a jazyka bez uživatelských identifikátorů.
+Návštěvník potřebuje před instalací poznat přínos každé služby. Regain chce zájemci umožnit snadno popsat vlastní firemní postup. Hlavní sdělení popisuje propojení firmy s AI. Příklad ukazuje, jak dnes dostupné pluginy pomohou s konkrétním úkolem. Technické detaily patří do [návodu správce](SETUP.md). Odkazy na web používají jen společné parametry kampaně a jazyka bez uživatelských identifikátorů.
 
 | Scénář | Podmínka a akce | Kritérium přijetí |
 |---|---|---|
 | UC-29 (BR-13, BR-01) | Návštěvník otevře [výchozí anglické představení](../README.md) a pod logem přepne na [češtinu](../README.cs.md). | V obou verzích vidí pod logem aktuální jazyk a odkaz na druhou verzi. U obou produktů najde příklad dotazu, přístup do služby i postup instalace. Rozpozná, co musí schválit a kdy potřebuje správce. |
+| UC-31 (BR-13) | Návštěvník přijde ze sdíleného odkazu na tržiště. | Náhled, popis a nadpisy představují Regain jako propojení firmy s AI. Nabídka pluginů odpovídá zveřejněným položkám [katalogu](../.claude-plugin/marketplace.json). |
 | UC-30 (BR-13) | Zájemce bez účtu vybere ukázky projektů nebo kontakt. | Odkaz vede přímo na příslušnou sekci webu Regain a odlišuje návštěvy z GitHubu. Kontakt je dostupný i e-mailem. |
 
 Implementováno v obou jazykových verzích. Ověření zahrnuje odkazy, příkazy a shodu s postupy pluginů. Počet návštěv a poptávek se zde nevyhodnocuje.

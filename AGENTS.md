@@ -10,7 +10,7 @@
 
 ## Public source and private ChatGPT marketplaces
 
-- Publish only Regain Brain and Regain Mail here. Use the local Git identity for commits. Keep private repository history separate.
+- Keep the marketplace tagline and social preview independent of the current product list. Publish only Regain components approved for public release. Use the local Git identity for commits. Keep private repository history separate.
 
 - Keep one source package per service under `plugins/`. The shared repository may include `scripts/build_chatgpt.py`, `scripts/publish_web.py` and `scripts/test_chatgpt.py`. Keep them workspace-independent and use synthetic IDs in examples and tests. Keep the Python tools under `scripts/` and run the documented commands from the repository root.
 - Keep real workspace and app IDs, customer names, private repository URLs, generated `.app.json` files, ZIPs and workspace catalogs out of the shared repository, including its commit history and release assets. Never commit credentials, OAuth codes or tokens, even to a private marketplace. Use the operator's authenticated Git and GitHub CLI.

@@ -7,15 +7,17 @@
 
 **English** · [Česky](README.cs.md)
 
-# From a customer question to a reply with Regain
+# Your business, connected to AI.
+
+Regain plugins connect the tools your team uses every day to Claude Code and ChatGPT. Choose the plugins you need, sign in with your own account and decide what your assistant can access.
+
+[Get started](#get-started) · [Explore Regain projects](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=en_projects#projekty) · [Talk to Regain](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=en_intro#kontakt)
+
+## How a team handles a last-minute change
 
 **“Can you still deliver by Friday if we change the dimensions today?”**
 
 Before you promise a date, you need to know what was agreed and what production still needs to confirm. **Regain Brain** finds the relevant records and cites the sources. **Regain Mail** finds the email thread and drafts a reply for your approval.
-
-Use either plugin independently in Claude Code or in ChatGPT web after workspace setup.
-
-[Get started](#get-started) · [Explore Regain projects](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=en_projects#projekty) · [Talk to Regain](https://regain.cz/?utm_source=github&utm_medium=referral&utm_campaign=regain_plugins&utm_content=en_intro#kontakt)
 
 ## Regain Brain
 
