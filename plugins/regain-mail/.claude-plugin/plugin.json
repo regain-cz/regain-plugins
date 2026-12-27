@@ -1,6 +1,6 @@
 {
   "name": "regain-mail",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Connect to Regain Mail and work with the mailboxes authorized by their owner.",
   "author": {
     "name": "Regain",
