@@ -76,7 +76,7 @@ Kurátor chce proměnit poznámky, přepisy či dokumenty v dohledatelné změny
 
 ### BR-07 · Zápis a obnova
 
-Autor chce uložit konkrétní opravu či syntézu bez ztráty původu. Cíl a verze vymezují každou operaci.
+Autor chce uložit opravu, kopii či syntézu do zvolené knihovny. Brain potřebuje přesné reference pro ověření práv a verzí. U přenosu mezi knihovnami je použije dočasně, aby se v cíli neukládaly údaje o zdrojové knihovně. Samostatnou kopii pak chrání pravidla cíle.
 
 [Balíček](../plugins/regain-brain/plugin.json) · [Postup](../plugins/regain-brain/skills/save-knowledge/SKILL.md)
 
@@ -84,6 +84,20 @@ Autor chce uložit konkrétní opravu či syntézu bez ztráty původu. Cíl a v
 |---|---|---|
 | UC-13 (BR-07) | Výslovně požádá o uložení do jednoznačné knihovny | Ověřit aktuální pravidla a revizi. U syntézy ukázat publikum a zdroje, zachovat reference a dohledat výsledek. |
 | UC-14 (BR-07) | Konflikt, neznámý výsledek nebo odmítnuté uvolnění zdroje | Zjistit stav původní operace, nezdvojovat ji ani nevypouštět reference pro obejití zákazu. |
+
+### BR-14 · Přenos mezi knihovnami na pokyn uživatele
+
+Přijato 28. 12. 2026 pro Brain 1.5.0. Autor smí na vlastní pokyn předat vybraný obsah čtenářům jiné knihovny i v jiném pracovním prostoru. Výslovný požadavek na konkrétní kopii stačí k podání. Při zpracování podkladů do návrhů zůstává nutné schválení po náhledu podle BR-05.
+
+[Zápis a pravidla pro přenos](../plugins/regain-brain/skills/save-knowledge/SKILL.md) · [Náhled](../plugins/regain-brain/skills/intake/SKILL.md) · [Kontroly balíčku](../scripts/test_chatgpt.py)
+
+| Scénář | Podmínka a akce | Kritérium přijetí |
+|---|---|---|
+| UC-32 (BR-14, BR-07) | Autor určí obsah a cíl. Připojení zahrnuje všechny knihovny, autor smí každý vnější zdroj číst a kopírovat a do cíle zapisovat. | Vysvětlit trvalý přístup podle pravidel cíle. Přesné reference předat službě k ověření, údaje o zdrojové knihovně do cíle nepřidávat. Originál zůstane beze změny. Ověřit výsledek operace a uložený text. |
+| UC-33 (BR-14, BR-05) | Chybí právo, rozsah připojení nebo pokyn člověka. Při příjmu podkladů schválil jen část návrhů. | Blokované položky vynechat z náhledu k publikaci a vysvětlit omezení. Odeslat pouze schválené dostupné návrhy se všemi jejich referencemi. Samostatný agent nesmí přenášet obsah. |
+| UC-34 (BR-14, BR-07) | Ověření vypršelo nebo se změnila revize. | Nejprve ověřit operaci a stav cíle. Při nejasném výsledku neopakovat. Před novým podáním znovu načíst práva a revize, použít nové ID a změněné návrhy znovu předložit ke schválení. |
+
+Implementováno v pokynech verze 1.5.0. Kontroly balíčku ověřily shodu verzí a přítomnost pravidel UC-32 až UC-34 v archivu. Neověřují rozhodování asistenta ani oprávnění na serveru.
 
 ### BR-08 · Jeden Regain Mail
 

@@ -8,6 +8,26 @@ from build_chatgpt import ROOT, SERVICES, build
 
 
 class WebCatalog(unittest.TestCase):
+    def test_brain_copy_guidance(self):
+        brain = ROOT / "plugins/regain-brain"
+        portable = json.loads((brain / "plugin.json").read_bytes())
+        claude = json.loads((brain / ".claude-plugin/plugin.json").read_bytes())
+        for field in ("name", "version", "description"):
+            self.assertEqual(portable[field], claude[field])
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "output"
+            build({"brain": "connector_test"}, out)
+            with ZipFile(out / "regain-brain.zip") as archive:
+                save = archive.read("skills/save-knowledge/SKILL.md").decode()
+                intake = archive.read("skills/intake/SKILL.md").decode()
+                for skill in (save, intake):
+                    for term in ("sourceReferences", "release_expired", "read_operation"):
+                        self.assertIn(term, skill)
+                for right in ("permissions.read", "permissions.copy", "permissions.edit"):
+                    self.assertIn(right, save)
+                self.assertNotIn("rejects source-derived saves across libraries", save)
+                self.assertNotIn("blocked for publication under the current cross-library policy", intake)
+
     def test_isolation_and_contents(self):
         with tempfile.TemporaryDirectory() as tmp:
             for team in ("alpha", "beta"):
