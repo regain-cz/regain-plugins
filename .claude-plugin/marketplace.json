@@ -10,7 +10,7 @@
     {
       "name": "regain-brain",
       "source": "./plugins/regain-brain",
-      "description": "Connect Regain Brain, set up libraries, turn supplied material into reviewed notes, and search and cite sources.",
+      "description": "Connect Regain Brain, set up libraries, search and cite sources, review notes and copy content between libraries on request.",
       "category": "productivity",
       "tags": [
         "knowledge",

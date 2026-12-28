@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "regain-brain",
-  "version": "1.4.0",
-  "description": "Connect Regain Brain, set up libraries, turn supplied material into reviewed notes, and search and cite sources.",
+  "version": "1.5.0",
+  "description": "Connect Regain Brain, set up libraries, search and cite sources, review notes and copy content between libraries on request.",
   "author": {
     "name": "Regain",
     "url": "https://github.com/regain-cz"
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Regain Brain",
         "shortDescription": "Regain Brain libraries",
-        "longDescription": "Connect to Regain Brain, find and cite approved library sources, set up libraries, and review and save notes.",
+        "longDescription": "Find and cite sources, set up libraries, review notes and copy selected content to another library when your permissions allow it.",
         "developerName": "Regain",
         "logo": "./assets/regain-brain-icon.png",
         "composerIcon": "./assets/regain-brain-icon.png",
