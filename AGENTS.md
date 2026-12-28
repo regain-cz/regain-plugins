@@ -1,5 +1,13 @@
 # Repository instructions
 
+## AI code review before merge and deployment
+
+- After opening a pull request, run an AI code review of its full diff yourself, without waiting to be asked. This applies to every coding agent. Use whatever review your tool offers, preferably in a fresh context or by a separate agent that did not write the change. Otherwise reread the full diff as a separate pass.
+- Look for bugs, regressions, security and data-access problems, and conflicts with this file and the specifications. Fix each valid finding in the same pull request, or record in its description why you left it.
+- If the content of the pull request changes after the review, review the new changes before merging.
+- Record the result in the pull request description: the reviewed commit, the findings and how each was resolved. Never claim a review that did not run.
+- Merge only after the review is complete and every valid finding is fixed or explained in the description. Deploy only reviewed and merged changes. This also applies to manual deployments and to pushes to a branch that deploys automatically. A passing review does not itself authorize a merge or a deployment. Existing approval rules still apply.
+
 ## Business requirements and user scenarios
 
 - Before implementing a requested change, compare it with accepted requirements, mapped scenarios, acceptance criteria and applicable constraints. Resolve every conflict **before implementing the affected behavior**. Correct it independently only when the resolution is unambiguous and preserves requirement meaning. Otherwise explain the conflict and its consequences, ask the requester for a decision and wait for an explicit answer. Do not silently override requirements or infer a decision from silence. An explicit change of requirement by the requester is a decision. Record it and update affected mappings before implementing. Continue independent work.
